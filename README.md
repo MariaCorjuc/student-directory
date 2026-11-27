@@ -237,7 +237,7 @@ Au fost executate 2 teste, ambele trecând cu succes.
 
 Dacă ați folosit instrumente de inteligență artificială, precizați care au fost acestea, pentru ce le-ați folosit și cum ați verificat rezultatele, conform fișei disciplinei. Dacă nu ați folosit astfel de instrumente, menționați acest lucru.
 
-*Declarație individuală: de completat.*
+*Am folosit ChatGPT pentru a înțelege mai bine anumite lucruri legate de Django și pentru a găsi răspunsuri la întrebările apărute în timpul realizării temei. Am verificat soluțiile prin testare.*
 
 ## Predare
 
