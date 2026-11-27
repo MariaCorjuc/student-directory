@@ -1,5 +1,3 @@
-# student-directory
-=======
 # Student Directory — proiect inițial
 
 Exercițiu de aprofundare pentru cursurile 7 și 8 de Tehnologii Web, anul universitar 2026–2027.
